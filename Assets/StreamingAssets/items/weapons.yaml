@@ -1,0 +1,32 @@
+- id: longsword
+  name: Довгий меч
+  type: Weapon
+  weaponType: Melee
+  diceType: D8
+  diceAmount: 1
+  bonusModifier: 0
+  buyPrice: 50
+  sellPrice: 25
+  range: 1
+
+
+- id: shortsword
+  name: Короткий меч
+  type: Weapon
+  weaponType: Melee
+  diceAmount: 1
+  diceType: D6
+  bonusModifier: 0
+  buyPrice: 50
+  sellPrice: 25
+
+- id: shortbow
+  name: Короткий лук
+  type: Weapon
+  weaponType: Ranged
+  range: 6
+  diceType: D6
+  diceAmount: 1
+  buyPrice: 50
+  sellPrice: 25
+  bonusModifier: 0

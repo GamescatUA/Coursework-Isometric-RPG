@@ -1,0 +1,15 @@
+name: Воїн
+maxHealth: 24
+#stats
+strength: 16
+dexterity: 12
+constitution: 14
+intelligence: 8
+wisdom: 10
+charisma: 10
+startingGold: 15
+startingWeaponId: "longsword"
+startingArmorId: "chainmail"
+startingItems:
+  - healing_potion
+  - healing_potion

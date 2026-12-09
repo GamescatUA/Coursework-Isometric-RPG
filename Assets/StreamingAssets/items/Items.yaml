@@ -1,0 +1,21 @@
+- id: healing_potion
+  name: Зілля лікування
+  type: Consumable
+  diceType: D4
+  diceAmount: 2
+  bonusModifier: 2
+  buyPrice: 50
+  sellPrice: 25
+
+- id: chainmail
+  name: Кольчуга
+  type: Armor
+  armorBonus: 4
+  buyPrice: 50
+  sellPrice: 25
+- id: leatherarmor
+  name: шкіряна броня
+  type: Armor
+  armorBonus: 1
+  buyPrice: 50
+  sellPrice: 25

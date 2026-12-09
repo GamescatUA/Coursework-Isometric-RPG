@@ -1,0 +1,11 @@
+name: Гоблін
+maxHealth: 12
+#stats
+strength: 12
+dexterity: 12
+constitution: 14
+intelligence: 8
+wisdom: 10  
+charisma: 10
+startingGold: 15
+startingWeaponId: "shortsword"
